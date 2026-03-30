@@ -1,3 +1,2 @@
-MONGO_URL=mongodb+srv://:<PASSWORD>@Database_name.c8tuhhl.mongodb.net/?appName=Database_name
-
+node modules
 .env
